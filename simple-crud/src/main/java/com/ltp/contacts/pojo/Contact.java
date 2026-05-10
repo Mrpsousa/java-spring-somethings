@@ -21,6 +21,17 @@ public class Contact {
     @NotBlank(message = "Phone number cannot be blank")
     private String phoneNumber;
 
+    public Contact(String id, String name, String phoneNumber) {
+        this.id = id;
+        this.name = name;
+        this.phoneNumber = phoneNumber;
+    }
+
+    public Contact(String name, String phoneNumber) {
+        this.name = name;
+        this.phoneNumber = phoneNumber;
+    }
+
     // Default constructor — Spring/Jackson calls this when converting JSON into a Contact object.
     // We use it to automatically assign a random unique ID to every new contact.
     // UUID.randomUUID() generates a globally unique string like "3f8b2c1a-...".

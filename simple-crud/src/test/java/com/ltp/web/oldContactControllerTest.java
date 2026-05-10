@@ -1,9 +1,11 @@
-package com.ltp.contacts.web;
+package com.ltp.web;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.ltp.contacts.exception.ContactNotFoundException;
 import com.ltp.contacts.pojo.Contact;
 import com.ltp.contacts.service.ContactService;
+import com.ltp.contacts.web.ContactController;
+
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
@@ -22,7 +24,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 @WebMvcTest(ContactController.class)
-class ContactControllerTest {
+class oldContactControllerTest {
 
     @Autowired
     private MockMvc mockMvc;
